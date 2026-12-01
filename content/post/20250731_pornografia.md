@@ -15,7 +15,7 @@ tags:
 - ética
 - pornografía
 title: Pornografía en El País
-url: /2025/eta-pornografia/
+url: /2025/pornografia-elpais/
 ---
 
 Hace cosa de 25 años, durante unos meses, uno de los anunciantes más notables de la versión digital de El País fue un estudio pornográfico. Me falla la memoria, pero pudiera haber sido Private. Vivía yo entonces en EEUU y frecuentaba las páginas de ese periódico para informarme de las cosas de casa. Me llamaron mucho la atención aquellos _banners_ (así era la publicidad de la época), sobre todo por el hecho de que un negocio que siempre se ha movido _subterráneamente_ hiciese ostentación de presencia nada menos que en uno de los medios más serios de toda España.
