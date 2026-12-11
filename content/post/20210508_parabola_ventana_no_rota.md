@@ -4,7 +4,7 @@ categories:
 - política
 date: 2021-05-08
 description: Una visión subjetiva sobre sobre educación y políticas públicas al respecto
-lastmod: '2025-11-22'
+lastmod: '2026-12-09'
 related:
 - 20210501_libertad_eleccion_educacion.md
 - 20240716_cortos.md
@@ -24,7 +24,7 @@ La parábola de la ventana rota fue formulada por Bastiat en 1850. La Wikipedia 
 
 Sin embargo:
 
-> La falacia de este razonamiento, según Bastiat, consiste en que se consideran los beneficios del cristal roto, pero se ignoran los costes escondidos; el comerciante está obligado a comprar una ventana nueva, cuando quizás fuera a comprar pan beneficiando al panadero. Al final, mirando el conjunto de la industria, se ha perdido el valor de un cristal, llegando Bastiat a la conclusión de que «la sociedad pierde el valor de los objetos inútilmente destruidos» y que «la destrucción no es beneficio».
+> La falacia de este razonamiento, según Bastiat, consiste en que se consideran los beneficios del cristal roto, pero se ignoran los costes ocultos; el comerciante está obligado a comprar una ventana nueva, cuando quizás fuera a comprar pan beneficiando al panadero. Al final, mirando el conjunto de la industria, se ha perdido el valor de un cristal, llegando Bastiat a la conclusión de que «la sociedad pierde el valor de los objetos inútilmente destruidos» y que «la destrucción no es beneficio».
 
 Una versión moderna y burda de esta parábola es la de aquellos operarios que, en palabras de un testigo ocular conocido mío, llegaron un buen día a una calle medio vacía con la furgoneta, sacaron de ella una maza, destrozaron una señal de tráfico, la fotografiaron, la arreglaron con cemento y cariño, la volvieron a fotografiar en toda su derechura y se largaron muy fehacientemente.
 

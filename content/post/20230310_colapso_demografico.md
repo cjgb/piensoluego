@@ -2,7 +2,7 @@
 categories:
 - supervivencia
 date: 2023-03-10
-lastmod: '2026-07-24'
+lastmod: '2026-12-09'
 related:
 - 20241101_valencia.md
 - 20231020_futuro_trabajo.md
@@ -24,7 +24,7 @@ _Huele a decadencia_. Así terminaba la anterior entrada de este blog y así pri
 
 Llevo tiempo siguiendo muy en diagonal, de reojo, la _realidad_, las noticias: solo traen ruido. Descontado, el ruido no deja de tener su función y si respondemos a él correctamente el 51% de las veces, caminaremos en una dirección no muy alejada de la conveniente.
 
-Pero mi inapetencia por el chascarrillo cotidiano tiene mucho que ver con el hecho de que enmascara lo que entiendo que se ha convertido en la mayor amenaza para nuestras sociedades (y, particularísimamente, la española): el colapso demográfico y, especialmente, el colapso del capital humano.
+El chascarrillo cotidiano que enmascara lo que entiendo que se ha convertido en la mayor amenaza para nuestras sociedades (y, particularísimamente, para la española): el colapso demográfico y, especialmente, el colapso del capital humano.
 
 En resumen, el lector atento descubrirá cómo cada vez vamos siendo menos ---aunque el vaciamiento no ocurra homogéneamente en lo geográfico--- y cómo comienzan a escasear, precisamente, los mejores: médicos, etc.
 

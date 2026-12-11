@@ -88,7 +88,7 @@ Porque, cuando le he preguntado a ChatGPT por la relación entre la mentira y la
 >   - Cooperación
 >   - Intencionalidad compartida
 >   - Transmisión cultural
-> - El engaño cumple un papel secundario, pero:
+> - El engaño desempeña un papel secundario, pero:
 >   - La violación de normas y su castigo requieren modelado mental.
 >   - La comunicación estratégica aumenta con la complejidad cultural.
 >

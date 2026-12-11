@@ -4,7 +4,7 @@ categories:
 date: 2022-04-08
 description: Mis primeras impresiones del libro "Los peligros de la moralidad" de
   Pablo Malo
-lastmod: '2025-12-16'
+lastmod: '2026-12-09'
 related:
 - 20211210_principios_moral.md
 - 20210109_moralizacion_amoralizacion.md
@@ -18,7 +18,7 @@ title: Un non sequitur aparente en "Los peligros de la moralidad"
 url: /2022/peligros-moralidad-non-sequitur/
 ---
 
-Estoy comenzando a leer el (muy recomendable) libro[_Los peligros de la moralidad_](https://www.goodreads.com/book/show/59463472-los-peligros-de-la-moralidad) de Pablo Malo. Como no lo he terminado aún, debería entenderse todo lo que sigue aquí como _crítica tentativa_. Solo quiero hacer constar un problema que he detectado en la estructura y argumento fundamental del libro tanto por el resumen que de él se hace en la introducción como por la lectura de los primeros capítulos.
+Estoy comenzando a leer el (muy recomendable) libro [_Los peligros de la moralidad_](https://www.goodreads.com/book/show/59463472-los-peligros-de-la-moralidad) de Pablo Malo. Como no lo he terminado aún, debería entenderse todo lo que sigue aquí como _crítica tentativa_. Solo quiero hacer constar un problema que he detectado en la estructura y argumento fundamental del libro tanto por el resumen que de él se hace en la introducción como por la lectura de los primeros capítulos.
 
 Estoy precisamente en los que describen la moralidad como un tipo de comportamiento moldeado por la evolución, una adaptación al medio. Nos comportamos como lo hacemos y seguimos unas reglas morales y no otras como producto de la evolución y la selección natural: son las más idóneas para nuestra supervivencia como especie (¿y como individuos también?). Que es algo con lo que, en principio, no tengo ningún problema.
 
