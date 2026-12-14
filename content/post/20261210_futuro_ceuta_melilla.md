@@ -1,7 +1,7 @@
 ---
 categories:
 - política
-date: 2026-12-12
+date: 2026-12-10
 description: "Si se proyectan las tendencias demográficas y políticas actuales, ¿cuál puede ser un escenario plausible para Ceuta y Melilla en 2100?"
 tags:
 - españa
