@@ -4,7 +4,7 @@ categories:
 date: 2026-06-17
 description: Sobre la tendencia a interpretar cualquier interés, análisis o distanciamiento
   respecto a una idea como evidencia de una simpatía secreta hacia ella.
-lastmod: '2026-06-25'
+lastmod: '2026-12-22'
 related:
 - 20250611_cortos.md
 - 20260423_scott_alexander.md
@@ -19,9 +19,9 @@ title: La falacia del «no me gustan las lentejas»
 url: /2026/falacia-no-me-gustan-las-lentejas/
 ---
 
-[Andrew Gelman escribió hace poco sobre Scott Alexander](https://statmodeling.stat.columbia.edu/2026/06/07/scott-alexander-as-a-modern-day-edmund-wilson/). Son tan interesantes los comentarios como el texto en sí.
+[Andrew Gelman escribió hace poco sobre Scott Alexander](https://statmodeling.stat.columbia.edu/2026/06/07/scott-alexander-as-a-modern-day-edmund-wilson/). Tan interesantes son los comentarios como el texto en sí.
 
-Parte de los razonamientos que se esgrimen parecen seguir un esquema muy particular que puede que otro haya identificado antes que yo, pero que se me ha ocurrido denominar la falacia del «no me gustan las lentejas». Es más o menos así:
+Parte de los razonamientos que se esgrimen parecen seguir un esquema muy particular que puede que otro haya identificado antes que yo. Se me ha ocurrido denominarlo la falacia del «no me gustan las lentejas». Es más o menos así:
 
 - X dice «no me gustan las lentejas».
 - Entonces Y, que ha oído el comentario de X, argumenta en estas líneas:
@@ -34,8 +34,6 @@ Podría decirse que tiene que ver con aquello de la _excusatio non petita_, que 
 
 Finalmente, le he pedido a ChatGPT que identifique las trazas de esta «falacia» en el texto enlazado más arriba y me ha contestado lo siguiente:
 
-> Resumidos de forma muy breve:
->
 > 1. "Dice que no es de extrema derecha, luego probablemente lo es." La negación explícita se interpreta como indicio de una posición oculta más cercana a la extrema derecha.
 > 2. "Aunque critique a la extrema derecha, sigue girando en torno a ella." El hecho de discutir frecuentemente ciertas ideas se toma como prueba de que son su verdadero marco de referencia.
 > 3. "Dedica mucho esfuerzo a entender a reaccionarios; algo tendrá que ver con ellos." El interés intelectual por analizar una corriente se interpreta como afinidad con ella.

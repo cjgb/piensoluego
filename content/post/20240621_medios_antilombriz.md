@@ -17,7 +17,7 @@ title: Medios antilombriz
 url: /2024/antilombriz/
 ---
 
-Cultivo lombrices en casa ---capturé unos cuantos ejemplares en la orilla del río--- con la esperanza vagamente inspirada en el conocimiento científico de que, en el momento en que se afiance y crezca la colonia, me ayuden a transformar basura en suelo rico para las macetas.
+Cultivo lombrices en casa ---capturé unos cuantos ejemplares en la orilla del río--- con la esperanza, vagamente inspirada en el conocimiento científico, de que, cuando se afiance la colonia, me ayuden a transformar basura en suelo rico para las macetas.
 
 Hay medios (de comunicación) que funcionan al revés: transforman información rica pero que no puede ser adecuadamente procesada por el ciudadano del percentil 60-70 para abajo, en basura informativa fácilmente asimilable. Podríamos considerarlos males necesarios para que la democracia opere de manera mínimamente popperiana.
 
